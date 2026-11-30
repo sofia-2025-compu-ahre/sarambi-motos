@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Información académica del Curso de Mecánica de Motocicletas en Sarambí Motos.">
+  <title>Sarambí Motos | El Curso</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Rutas relativas desde /html -->
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/secciones.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <a href="../index.html" class="logo" aria-label="Sarambí Motos - Ir al inicio">
+        <span class="logo__badge">SM</span>
+        <div class="logo__text">
+          <span class="logo__title">SARAMBÍ</span>
+          <span class="logo__subtitle">MOTOS</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="nav-menu" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="../index.html" class="nav__link">Inicio</a></li>
+          <li><a href="nuestrocentro.html" class="nav__link">Nuestro Centro</a></li>
+          <li><a href="cursos.html" class="nav__link nav__link--active">El Curso</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL: EL CURSO -->
+  <main>
+    <section class="section">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__tag">INFORMACIÓN ACADÉMICA</span>
+          <h1 class="section__title">El Curso</h1>
+          <p class="section__intro">
+            Conocé la estructura general de cursado, carga horaria y modalidad de nuestra capacitación inicial en mecánica de motocicletas.
+          </p>
+        </header>
+
+        <!-- TABLA / CUADRO UNIFICADO DE 4 COLUMNAS (Igual a tu esquema) -->
+        <div class="curso-table">
+          
+          <!-- Columna 1: Duración / carga -->
+          <article class="curso-table__col">
+            <div class="curso-table__head">
+              <h2>Duración / carga</h2>
+            </div>
+            <div class="curso-table__body">
+              <p class="curso-table__main-data">3 meses · 16 h mensuales · 48 h totales</p>
+              <p class="curso-table__sub-data">Cursado intensivo y progresivo orientado a la práctica real en taller.</p>
+            </div>
+          </article>
+
+          <!-- Columna 2: Modalidad -->
+          <article class="curso-table__col">
+            <div class="curso-table__head">
+              <h2>Modalidad</h2>
+            </div>
+            <div class="curso-table__body">
+              <p class="curso-table__main-data">Presencial · lunes y miércoles · 2 h por clase</p>
+              <p class="curso-table__sub-data">Turnos específicos a confirmar al momento de la inscripción.</p>
+            </div>
+          </article>
+
+          <!-- Columna 3: Certificación -->
+          <article class="curso-table__col">
+            <div class="curso-table__head">
+              <h2>Certificación</h2>
+            </div>
+            <div class="curso-table__body">
+              <p class="curso-table__main-data">Certificado propio de Sarambí Motos</p>
+              <p class="curso-table__sub-data">Acredita las horas y competencias prácticas cursadas en nuestro centro.</p>
+            </div>
+          </article>
+
+          <!-- Columna 4: Inscripciones -->
+          <article class="curso-table__col curso-table__col--highlight">
+            <div class="curso-table__head">
+              <h2>Inscripciones</h2>
+            </div>
+            <div class="curso-table__body">
+              <p class="curso-table__main-data">Primeros días de enero de 2027</p>
+              <p class="curso-table__sub-data">Cupos limitados por capacidad de banco de trabajo.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Nota aclaratoria institucional -->
+        <div class="curso__notice" role="note">
+          <p>
+            <strong>Información importante:</strong> Los horarios específicos de turno y aranceles vigentes se confirman directamente por nuestros canales oficiales al abrir la inscripción. La certificación emitida corresponde a un certificado privado de capacitación otorgado por <em>Sarambí Motos</em>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="logo">
+          <span class="logo__badge">SM</span>
+          <div class="logo__text">
+            <span class="logo__title">SARAMBÍ</span>
+            <span class="logo__subtitle">MOTOS</span>
+          </div>
+        </div>
+        <p class="footer__desc">
+          Centro de formación profesional en mecánica de motocicletas. Aprendé mecánica, desarrollá tus habilidades y construí tu futuro laboral.
+        </p>
+      </div>
+
+      <div class="footer__nav">
+        <h3 class="footer__heading">Secciones</h3>
+        <ul class="footer__list">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="nuestrocentro.html">Nuestro Centro</a></li>
+          <li><a href="cursos.html">El Curso</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__contact">
+        <h3 class="footer__heading">Consultas</h3>
+        <p class="footer__text">Inscripciones: Primeros días de enero de 2027.</p>
+        <a 
+          href="https://wa.me/5490000000000?text=Hola%20Saramb%C3%AD%20Motos,%20quisiera%20hacer%20una%20consulta." 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="btn btn--primary btn--sm">
+          Escribir por WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 Sarambí Motos · Formación Técnica en Mecánica de Motocicletas. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+/*Archivo COMPARTIDO (Colores, fuentes, botones, tarjetas)*/
+/* ==========================================================================
+   ESTILOS COMPARTIDOS - SARAMBÍ MOTOS (Sistema de Diseño Institucional)
+   Archivo base para todo el equipo (No editar sin avisar al compañero)
+   ========================================================================== */
+
+:root {
+  /* Paleta de Colores Institucional */
+  --color-amarillo: #F5C400;
+  --color-amarillo-calido: #FFD54A;
+  --color-negro: #171717;
+  --color-blanco: #FFFFFF;
+  --color-gris-fondo: #F2F2F2;
+  --color-texto: #252525;
+  --color-texto-suave: #555555;
+  --color-borde: #DCDCDC;
+
+  /* Tipografías */
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+
+  /* Espaciados */
+  --space-xs: 0.5rem;   /* 8px */
+  --space-sm: 1rem;     /* 16px */
+  --space-md: 1.5rem;   /* 24px */
+  --space-lg: 2.5rem;   /* 40px */
+  --space-xl: 4rem;     /* 64px */
+
+  /* Contenedor y Bordes */
+  --container-max: 1140px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-card: 0 4px 12px rgba(23, 23, 23, 0.08);
+  --transition: 0.25s ease;
+}
+
+/* Reset Básico */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-texto);
+  background-color: var(--color-blanco);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--color-negro);
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Contenedor Global */
+.container {
+  width: 90%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+}
+
+/* Estructura Base de Secciones */
+.section {
+  padding-block: var(--space-xl);
+}
+
+.section--light {
+  background-color: var(--color-gris-fondo);
+}
+
+.section__header {
+  max-width: 720px;
+  margin-bottom: var(--space-lg);
+}
+
+.section__tag {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-negro);
+  background-color: var(--color-amarillo);
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-xs);
+}
+
+.section__title {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 800;
+  margin-bottom: var(--space-sm);
+}
+
+.section__intro {
+  font-size: 1.05rem;
+  color: var(--color-texto-suave);
+}
+
+/* Botones Compartidos */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.85rem 1.5rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background-color var(--transition), transform var(--transition), border-color var(--transition);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn--primary {
+  background-color: var(--color-amarillo);
+  color: var(--color-negro);
+  border-color: var(--color-amarillo);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-amarillo-calido);
+  border-color: var(--color-amarillo-calido);
+}
+
+.btn--whatsapp {
+  background-color: var(--color-negro);
+  color: var(--color-blanco);
+  border-color: var(--color-negro);
+}
+
+.btn--whatsapp:hover {
+  background-color: #2f2f2f;
+  border-color: var(--color-amarillo);
+}
+
+.btn--sm {
+  padding: 0.6rem 1.1rem;
+  font-size: 0.85rem;
+}
+
+/* Tarjetas Compartidas */
+.card {
+  background-color: var(--color-blanco);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--color-borde);
+}
+
+.card__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.card__text {
+  font-size: 0.95rem;
+  color: var(--color-texto-suave);
+}

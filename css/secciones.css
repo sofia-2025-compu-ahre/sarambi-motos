@@ -1,0 +1,248 @@
+/* ==========================================================================
+   ESTILOS DE SECCIONES: INICIO, NUESTRO CENTRO Y EL CURSO
+   ========================================================================== */
+
+/* --- NORMALIZACIÓN DE IMÁGENES (Fácil reemplazo a futuro) --- */
+.media-frame {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 3px solid var(--color-negro);
+  box-shadow: 8px 8px 0 var(--color-amarillo);
+  background-color: var(--color-negro);
+}
+
+.media-frame__img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center;
+}
+
+.media-frame__caption {
+  background-color: var(--color-negro);
+  color: var(--color-amarillo);
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.5rem 0.9rem;
+}
+
+/* --- 1. SECCIÓN INICIO (HERO) --- */
+.hero {
+  padding-block: var(--space-xl);
+  background: linear-gradient(180deg, var(--color-blanco) 0%, var(--color-gris-fondo) 100%);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.badge-tech {
+  display: inline-block;
+  background-color: var(--color-negro);
+  color: var(--color-amarillo);
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.hero__title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: var(--space-sm);
+}
+
+.hero__lema {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--color-texto);
+  border-left: 4px solid var(--color-amarillo);
+  padding-left: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+@media (max-width: 860px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- 2. SECCIÓN NUESTRO CENTRO (3 Imágenes vs 4 Textos parejos) --- */
+.centro__grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: stretch;
+  gap: var(--space-lg);
+}
+
+.centro__media-column {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.media-frame--tall {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.media-frame--tall .media-frame__img {
+  flex: 1;
+  min-height: 170px;
+  aspect-ratio: auto;
+}
+
+.centro__features {
+  display: grid;
+  grid-template-rows: repeat(4, 1fr);
+  gap: var(--space-md);
+}
+
+.card--border-left {
+  border-left: 5px solid var(--color-amarillo);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+@media (max-width: 860px) {
+  .centro__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .media-frame--tall .media-frame__img {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+/* --- 3. SECCIÓN EL CURSO (Cuadro unificado de 4 columnas con cabecera y cuerpo) --- */
+.curso-table {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 2px solid var(--color-negro);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-blanco);
+  box-shadow: 8px 8px 0 var(--color-amarillo);
+  margin-bottom: var(--space-lg);
+}
+
+.curso-table__col {
+  display: flex;
+  flex-direction: column;
+  border-right: 2px solid var(--color-negro);
+}
+
+.curso-table__col:last-child {
+  border-right: none;
+}
+
+.curso-table__head {
+  background-color: var(--color-negro);
+  color: var(--color-blanco);
+  padding: 1.1rem 1.2rem;
+  border-bottom: 3px solid var(--color-amarillo);
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+}
+
+.curso-table__head h2 {
+  color: var(--color-blanco);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.curso-table__col--highlight .curso-table__head {
+  background-color: var(--color-amarillo);
+}
+
+.curso-table__col--highlight .curso-table__head h2 {
+  color: var(--color-negro);
+}
+
+.curso-table__body {
+  padding: 1.5rem 1.2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 210px;
+}
+
+.curso-table__main-data {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.08rem;
+  color: var(--color-negro);
+  margin-bottom: 0.75rem;
+}
+
+.curso-table__sub-data {
+  font-size: 0.92rem;
+  color: var(--color-texto-suave);
+}
+
+/* Responsive para Tabletas (2x2) */
+@media (max-width: 920px) {
+  .curso-table {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .curso-table__col:nth-child(2) {
+    border-right: none;
+  }
+
+  .curso-table__col:nth-child(1),
+  .curso-table__col:nth-child(2) {
+    border-bottom: 2px solid var(--color-negro);
+  }
+}
+
+/* Responsive para Celulares (1 columna apilada) */
+@media (max-width: 560px) {
+  .curso-table {
+    grid-template-columns: 1fr;
+  }
+
+  .curso-table__col {
+    border-right: none;
+    border-bottom: 2px solid var(--color-negro);
+  }
+
+  .curso-table__col:last-child {
+    border-bottom: none;
+  }
+
+  .curso-table__body {
+    min-height: auto;
+  }
+}
+
+.curso__notice {
+  background-color: var(--color-gris-fondo);
+  border-left: 4px solid var(--color-negro);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  color: var(--color-texto);
+}

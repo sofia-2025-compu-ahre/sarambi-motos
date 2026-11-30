@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conocé Sarambí Motos: buen ambiente de estudio, formación presencial teórico-práctica y acompañamiento docente.">
+  <title>Sarambí Motos | Nuestro Centro</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Rutas relativas desde /html -->
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/secciones.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <a href="../index.html" class="logo" aria-label="Sarambí Motos - Ir al inicio">
+        <span class="logo__badge">SM</span>
+        <div class="logo__text">
+          <span class="logo__title">SARAMBÍ</span>
+          <span class="logo__subtitle">MOTOS</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="nav-menu" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="../index.html" class="nav__link">Inicio</a></li>
+          <li><a href="nuestrocentro.html" class="nav__link nav__link--active">Nuestro Centro</a></li>
+          <li><a href="cursos.html" class="nav__link">El Curso</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL: NUESTRO CENTRO -->
+  <main>
+    <section class="section section--light">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__tag">INSTITUCIÓN</span>
+          <h1 class="section__title">Nuestro Centro</h1>
+          <p class="section__intro">
+            En <strong>Sarambí Motos</strong> contamos con un <strong>excelente ambiente de estudio</strong>, cercano y equipado con herramientas reales para que aprendas desde cero y acompañemos cada paso de tu proceso formativo.
+          </p>
+        </header>
+
+        <!-- GRILLA ALINEADA: 3 IMÁGENES A LA IZQUIERDA / 4 CAJAS DE TEXTO A LA DERECHA -->
+        <div class="centro__grid">
+          
+          <!-- COLUMNA IZQUIERDA: 3 IMÁGENES -->
+          <div class="centro__media-column">
+            <!-- Imagen 1 -->
+            <figure class="media-frame media-frame--tall">
+              <img 
+                src="../img/centro-practica.jpg" 
+                onerror="this.src='https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80'"
+                alt="Taller equipado para prácticas de mecánica de motocicletas en Sarambí Motos" 
+                class="media-frame__img">
+              <figcaption class="media-frame__caption">Taller equipado para prácticas</figcaption>
+            </figure>
+
+            <!-- Imagen 2 -->
+            <figure class="media-frame media-frame--tall">
+              <img 
+                src="../img/profesor-alumno.jpg" 
+                onerror="this.src='https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80'"
+                alt="Profesor de mecánica explicando procedimientos técnicos a un alumno en el taller" 
+                class="media-frame__img">
+              <figcaption class="media-frame__caption">Acompañamiento docente personalizado</figcaption>
+            </figure>
+
+            <!-- Imagen 3 (Nueva: guardala como /img/centro-ambiente.jpg) -->
+            <figure class="media-frame media-frame--tall">
+              <img 
+                src="../img/centro-ambiente.jpg" 
+                onerror="this.src='https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=80'"
+                alt="Buen ambiente de estudio y trabajo en equipo en Sarambí Motos" 
+                class="media-frame__img">
+              <figcaption class="media-frame__caption">Buen ambiente de estudio y compañerismo</figcaption>
+            </figure>
+          </div>
+
+          <!-- COLUMNA DERECHA: 4 CAJAS DE TEXTO -->
+          <div class="centro__features">
+            <article class="card card--border-left">
+              <h2 class="card__title">Formación presencial teórico-práctica</h2>
+              <p class="card__text">Combinamos fundamentos técnicos esenciales con trabajo directo sobre motores, sistemas eléctricos y mantenimiento general.</p>
+            </article>
+
+            <article class="card card--border-left">
+              <h2 class="card__title">Enseñanza clara</h2>
+              <p class="card__text">Metodología paso a paso, sin vueltas innecesarias, diseñada tanto para principiantes como para entusiastas que buscan ordenar sus conocimientos.</p>
+            </article>
+
+            <article class="card card--border-left">
+              <h2 class="card__title">Acompañamiento docente</h2>
+              <p class="card__text">Instructores con experiencia real en taller que supervisan tus maniobras y despejan dudas en tiempo real.</p>
+            </article>
+
+            <article class="card card--border-left">
+              <h2 class="card__title">Orientación al desarrollo de habilidades laborales</h2>
+              <p class="card__text">Fomentamos buenas prácticas de diagnóstico, orden, seguridad e higiene requeridas en el ámbito laboral del taller.</p>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="logo">
+          <span class="logo__badge">SM</span>
+          <div class="logo__text">
+            <span class="logo__title">SARAMBÍ</span>
+            <span class="logo__subtitle">MOTOS</span>
+          </div>
+        </div>
+        <p class="footer__desc">
+          Centro de formación profesional en mecánica de motocicletas. Aprendé mecánica, desarrollá tus habilidades y construí tu futuro laboral.
+        </p>
+      </div>
+
+      <div class="footer__nav">
+        <h3 class="footer__heading">Secciones</h3>
+        <ul class="footer__list">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="nuestrocentro.html">Nuestro Centro</a></li>
+          <li><a href="cursos.html">El Curso</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__contact">
+        <h3 class="footer__heading">Consultas</h3>
+        <p class="footer__text">Inscripciones: Primeros días de enero de 2027.</p>
+        <a 
+          href="https://wa.me/5490000000000?text=Hola%20Saramb%C3%AD%20Motos,%20quisiera%20hacer%20una%20consulta." 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="btn btn--primary btn--sm">
+          Escribir por WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 Sarambí Motos · Formación Técnica en Mecánica de Motocicletas. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
